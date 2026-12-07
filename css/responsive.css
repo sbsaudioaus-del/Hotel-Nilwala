@@ -1,0 +1,142 @@
+/* ==========================================================================
+   HOTEL NILWALA — RESPONSIVE LAYOUTS (Desktop, Tablet, Mobile)
+   ========================================================================== */
+
+@media (max-width: 1120px) {
+  .hero-inquiry-form {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .features-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .attractions-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 920px) {
+  .mobile-menu-toggle {
+    display: inline-flex;
+  }
+
+  .nav-right {
+    position: fixed;
+    top: var(--nav-height);
+    left: 0;
+    right: 0;
+    background: rgba(255, 255, 255, 0.99);
+    border-bottom: 1px solid var(--border-light);
+    box-shadow: 0 22px 45px -15px rgba(9, 32, 56, 0.24);
+    flex-direction: column;
+    align-items: stretch;
+    padding: 1.5rem 1.5rem 2rem;
+    gap: 1.25rem;
+    transform: translateY(-115%);
+    opacity: 0;
+    pointer-events: none;
+    transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.28s ease;
+  }
+
+  .nav-right.is-open {
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.9rem;
+  }
+
+  .nav-link {
+    width: 100%;
+    font-size: 1.05rem;
+    padding-block: 0.45rem;
+  }
+
+  .nav-book-btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .split-grid,
+  .river-grid,
+  .rooms-grid,
+  .reviews-layout,
+  .contact-layout {
+    grid-template-columns: 1fr;
+    gap: 2.25rem;
+  }
+}
+
+@media (max-width: 680px) {
+  :root {
+    --nav-height: 76px;
+  }
+
+  .section {
+    padding-block: 4rem;
+  }
+
+  .brand-meta {
+    display: none;
+  }
+
+  .hero {
+    min-height: auto;
+    padding-block: 3.75rem 2.75rem;
+  }
+
+  .hero-inquiry-form,
+  .form-grid,
+  .river-pills,
+  .highlights-strip,
+  .ota-badges-row,
+  .features-grid,
+  .attractions-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .room-thumbs {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    padding-inline: 1.25rem;
+  }
+
+  .room-card__body,
+  .form-card,
+  .modal-dialog {
+    padding: 1.45rem;
+  }
+
+  .footer-wave svg {
+    height: 68px;
+  }
+
+  .floating-dock {
+    right: 0.9rem;
+    bottom: 0.9rem;
+  }
+
+  .float-btn span {
+    display: none;
+  }
+
+  .float-btn {
+    padding: 0.85rem;
+    border-radius: 50%;
+  }
+
+  .chatbot-window {
+    right: 0.75rem;
+    bottom: 5.3rem;
+    width: calc(100vw - 1.5rem);
+  }
+}

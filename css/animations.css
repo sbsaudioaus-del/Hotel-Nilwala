@@ -1,0 +1,164 @@
+/* ==========================================================================
+   HOTEL NILWALA — ANIMATIONS & SCROLL TRANSITIONS
+   Lightweight GPU-accelerated effects driven by IntersectionObserver
+   ========================================================================== */
+
+/* Page Entry Transition */
+@keyframes pageFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+main {
+  animation: pageFadeIn 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Scroll Reveal Initial States */
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.72s cubic-bezier(0.22, 1, 0.36, 1), transform 0.72s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+[data-reveal='fade'] {
+  transform: none;
+}
+
+[data-reveal='slide-left'] {
+  transform: translateX(-32px);
+}
+
+[data-reveal='slide-right'] {
+  transform: translateX(32px);
+}
+
+[data-reveal='zoom'] {
+  transform: scale(0.95);
+}
+
+[data-reveal].is-visible {
+  opacity: 1;
+  transform: translate(0, 0) scale(1);
+}
+
+/* Subtle Button Sheen */
+.btn--primary::before,
+.btn--whatsapp::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 65%;
+  height: 100%;
+  background: linear-gradient(
+    110deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.28) 50%,
+    transparent 100%
+  );
+  transition: left 0.65s ease;
+  pointer-events: none;
+}
+
+.btn--primary:hover::before,
+.btn--whatsapp:hover::before {
+  left: 135%;
+}
+
+/* Gentle Floating Pulse for Hero Badge & Floating Controls */
+@keyframes gentleFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+.animate-float-gentle {
+  animation: gentleFloat 4.2s ease-in-out infinite;
+}
+
+/* Footer Wave Gentle Shimmer */
+@keyframes waveSlide {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(-12px);
+  }
+}
+
+.footer-wave__layer-back {
+  animation: waveSlide 9s ease-in-out infinite;
+}
+
+/* Modal & Chatbot Pop-in */
+@keyframes dialogPopIn {
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.modal-backdrop.is-open .modal-dialog,
+.chatbot-window.is-open {
+  animation: dialogPopIn 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Respect Reduced Motion Preferences */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/* December Seasonal Snowfall */
+.hn-snow-layer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9998;
+  overflow: hidden;
+}
+
+@keyframes hnSnowFall {
+  0% {
+    transform: translate3d(0, -10vh, 0) rotate(0deg);
+  }
+  100% {
+    transform: translate3d(var(--snow-drift, 24px), 108vh, 0) rotate(360deg);
+  }
+}
+
+.hn-snowflake {
+  position: absolute;
+  top: -10vh;
+  color: rgba(255, 255, 255, 0.92);
+  text-shadow: 0 2px 6px rgba(14, 165, 233, 0.45);
+  user-select: none;
+  animation: hnSnowFall linear infinite;
+}

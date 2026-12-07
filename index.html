@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hotel Nilwala | Luxury Riverfront & Coastal Hotel in Aluthgama, Sri Lanka</title>
+  <meta name="description" content="Discover Hotel Nilwala in Aluthgama, Sri Lanka — welcoming guests since 1992. Riverfront relaxation, moments from Bentota Beach, boat safaris, weddings, and comfortable rooms.">
+  <link rel="icon" type="image/png" href="assets/logo/hotel-nilwala-logo.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- STICKY NAVIGATION -->
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-link" aria-label="Hotel Nilwala Home">
+        <img src="assets/logo/hotel-nilwala-logo.png" alt="Hotel Nilwala Aluthgama Official Logo" class="brand-logo-img">
+        <div class="brand-meta">
+          <span class="brand-meta__name">Hotel Nilwala</span>
+          <span class="brand-meta__tag">Aluthgama · Est. 1992</span>
+        </div>
+      </a>
+
+      <button type="button" class="mobile-menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav class="nav-right" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link is-active">Home</a></li>
+          <li><a href="rooms.html" class="nav-link">Rooms</a></li>
+          <li><a href="weddings.html" class="nav-link">Weddings &amp; Events</a></li>
+          <li><a href="attractions.html" class="nav-link">Attractions</a></li>
+          <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+        </ul>
+        <button type="button" class="btn btn--primary nav-book-btn" data-open-booking>BOOK NOW</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="hero__media" aria-hidden="true">
+        <img src="assets/images/property/pool-river-view.jpg" alt="Hotel Nilwala swimming pool overlooking the serene river and coconut palms in Aluthgama" class="hero__img">
+      </div>
+      <div class="hero__overlay" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="hero__content" data-reveal="fade">
+          <div class="hero__since animate-float-gentle">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 16.8l-6.2 4.5 2.4-7.4L2 9.4h7.6z"/></svg>
+            Welcoming Guests Since 1992 · Aluthgama, Sri Lanka
+          </div>
+          <h1 class="hero__title">DISCOVER THE BEAUTY OF HOTEL NILWALA</h1>
+          <p class="hero__subtitle">Where the River Meets the Ocean. Experience Relaxation, Comfort and Sri Lankan Hospitality.</p>
+          <div class="hero__actions">
+            <a href="rooms.html" class="btn btn--primary">Explore Our Rooms</a>
+            <button type="button" class="btn btn--white-glass" data-open-booking>Make an Inquiry</button>
+          </div>
+        </div>
+
+        <!-- TRANSPARENT BOOKING INQUIRY PANEL -->
+        <div class="hero-inquiry-panel" data-reveal>
+          <form id="hero-quick-inquiry-form" class="hero-inquiry-form" aria-label="Quick Stay Inquiry">
+            <div class="field-group">
+              <label for="hq-checkin">Check-in</label>
+              <input type="date" id="hq-checkin" name="checkin" class="field-control" required>
+            </div>
+            <div class="field-group">
+              <label for="hq-checkout">Check-out</label>
+              <input type="date" id="hq-checkout" name="checkout" class="field-control" required>
+            </div>
+            <div class="field-group">
+              <label for="hq-adults">Adults</label>
+              <select id="hq-adults" name="adults" class="field-control">
+                <option value="1">1 Adult</option>
+                <option value="2" selected>2 Adults</option>
+                <option value="3">3 Adults</option>
+                <option value="4">4 Adults</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label for="hq-children">Children</label>
+              <select id="hq-children" name="children" class="field-control">
+                <option value="0" selected>0 Children</option>
+                <option value="1">1 Child</option>
+                <option value="2">2 Children</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label for="hq-room">Room Type</label>
+              <select id="hq-room" name="roomType" class="field-control">
+                <option value="Deluxe Double Room with Balcony and Sea View">Deluxe Double (Balcony &amp; Sea View)</option>
+                <option value="Superior Double Room">Superior Double Room</option>
+                <option value="Flexible / Recommend Best Available Option">Any Available Room</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn--primary">Check Inquiry</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- WELCOME SECTION -->
+    <section class="section">
+      <div class="container split-grid">
+        <div class="media-frame media-frame--tall" data-reveal="slide-left">
+          <img src="assets/images/property/balcony-river-chairs.jpg" alt="Private balcony doors and woven teak seating overlooking the river at Hotel Nilwala" loading="lazy">
+          <div class="media-badge">
+            <strong>Kaluwamodara, Aluthgama</strong>
+            <span>Riverfront serenity · Moments from Bentota Beach</span>
+          </div>
+        </div>
+
+        <div data-reveal="slide-right">
+          <span class="eyebrow">Sri Lankan Hospitality</span>
+          <h2 class="section-title">Welcome to Hotel Nilwala</h2>
+          <p class="section-subtitle" style="margin-bottom: 1.5rem;">
+            Discover a peaceful escape at Hotel Nilwala, Aluthgama. Located along the beautiful river and just moments away from the beach, our hotel offers a relaxing atmosphere for travellers, families, couples and groups. Experience the beauty of Sri Lanka while enjoying warm hospitality and memorable moments.
+          </p>
+          <div style="display:flex; flex-wrap:wrap; gap:0.85rem;">
+            <a href="rooms.html" class="btn btn--primary">Explore Rooms</a>
+            <a href="contact.html" class="btn btn--outline">Visit &amp; Directions</a>
+          </div>
+
+          <div class="highlights-strip">
+            <div class="highlight-pill">
+              <span class="highlight-pill__value">1992</span>
+              <span class="highlight-pill__label">Welcoming Guests Since</span>
+            </div>
+            <div class="highlight-pill">
+              <span class="highlight-pill__value">200 m</span>
+              <span class="highlight-pill__label">To Bentota Beach</span>
+            </div>
+            <div class="highlight-pill">
+              <span class="highlight-pill__value">8.8/10</span>
+              <span class="highlight-pill__label">Booking.com Rating</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY CHOOSE HOTEL NILWALA -->
+    <section class="section section--sky">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow">Signature Experience</span>
+          <h2 class="section-title">Why Choose Hotel Nilwala?</h2>
+          <p class="section-subtitle">
+            Combining over three decades of authentic Sri Lankan warmth with scenic river views, coastal access, and memorable experiences in Aluthgama.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card" data-reveal style="--reveal-delay: 0ms;">
+            <div class="feature-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="5"/><path d="M12 13v9m-4-3 4 3 4-3"/></svg>
+            </div>
+            <h3 class="feature-card__title">Established in 1992</h3>
+            <p class="feature-card__text">More than three decades of trusted Sri Lankan hospitality, welcoming guests from across the globe.</p>
+          </article>
+
+          <article class="feature-card" data-reveal style="--reveal-delay: 60ms;">
+            <div class="feature-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 15c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/><path d="M2 19c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/><circle cx="17" cy="6" r="3"/></svg>
+            </div>
+            <h3 class="feature-card__title">Beautiful River Views</h3>
+            <p class="feature-card__text">Wake up to serene river vistas, palm-lined shores, and glowing tropical sunsets from the property.</p>
+          </article>
+
+          <article class="feature-card" data-reveal style="--reveal-delay: 120ms;">
+            <div class="feature-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a7 7 0 0 1 7 7H5a7 7 0 0 1 7-7z"/><path d="M12 10v11"/><path d="M4 21h16"/></svg>
+            </div>
+            <h3 class="feature-card__title">Close to the Beach</h3>
+            <p class="feature-card__text">Conveniently situated just 200 m from Bentota Beach and 800 m from Moragalla Beach.</p>
+          </article>
+
+          <article class="feature-card" data-reveal style="--reveal-delay: 180ms;">
+            <div class="feature-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7v11m18-7v7M3 14h18"/><path d="M5 10h6a2 2 0 0 1 2 2v2H5z"/></svg>
+            </div>
+            <h3 class="feature-card__title">Comfortable Accommodation</h3>
+            <p class="feature-card__text">Air-conditioned Deluxe Balcony rooms and modern Superior Double rooms designed for restful stays.</p>
+          </article>
+
+          <article class="feature-card" data-reveal style="--reveal-delay: 0ms;">
+            <div class="feature-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 17l4-4 4 4 4-4 6 6"/><path d="M14 7l3-3 3 3"/><path d="M17 4v9"/></svg>
+            </div>
+            <h3 class="feature-card__title">Water Sports Experiences</h3>
+            <p class="feature-card__text">On-site canoeing and fishing alongside convenient access to nearby Bentota coastal water sports.</p>
+          </article>
+
+          <article class="feature-card" data-reveal style="--reveal-delay: 60ms;">
+            <div class="feature-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 16h18l-2 4H5l-2-4z"/><path d="M12 4v12m0-12 6 8H12"/></svg>
+            </div>
+            <h3 class="feature-card__title">Boat Safari Arrangements</h3>
+            <p class="feature-card__text">Scenic mangrove and river boat safaris arranged directly through the Hotel Nilwala team.</p>
+          </article>
+
+          <article class="feature-card" data-reveal style="--reveal-delay: 120ms;">
+            <div class="feature-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg>
+            </div>
+            <h3 class="feature-card__title">Wedding Celebrations</h3>
+            <p class="feature-card__text">Host intimate riverside receptions, special milestones, and group celebrations with dedicated event assistance.</p>
+          </article>
+
+          <article class="feature-card" data-reveal style="--reveal-delay: 180ms;">
+            <div class="feature-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3 class="feature-card__title">Friendly Hospitality</h3>
+            <p class="feature-card__text">Rated 9.1/10 for Staff on Booking.com — personalized care for couples, families, and solo travelers.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- RIVER EXPERIENCES SECTION -->
+    <section class="section">
+      <div class="container river-grid">
+        <div data-reveal="slide-left">
+          <span class="eyebrow">Waterfront &amp; Adventures</span>
+          <h2 class="section-title">Experience the Beauty of the River</h2>
+          <p class="section-subtitle">
+            Discover the peaceful beauty of the surrounding waterways and enjoy memorable experiences with exciting river activities. Our team is delighted to arrange boat safari excursions directly for Hotel Nilwala guests.
+          </p>
+
+          <div class="river-pills">
+            <div class="river-pill">
+              <span class="river-pill__dot"></span>
+              <div>
+                <strong>Boat Safari</strong>
+                <span>Arranged directly through Hotel Nilwala</span>
+              </div>
+            </div>
+            <div class="river-pill">
+              <span class="river-pill__dot"></span>
+              <div>
+                <strong>River Exploration</strong>
+                <span>Mangrove canals &amp; serene sunset views</span>
+              </div>
+            </div>
+            <div class="river-pill">
+              <span class="river-pill__dot"></span>
+              <div>
+                <strong>Water Sports</strong>
+                <span>Canoeing, fishing &amp; coastal sports nearby</span>
+              </div>
+            </div>
+            <div class="river-pill">
+              <span class="river-pill__dot"></span>
+              <div>
+                <strong>Relaxing River Experiences</strong>
+                <span>Poolside lounging facing the water</span>
+              </div>
+            </div>
+          </div>
+
+          <div style="display:flex; flex-wrap:wrap; gap:0.85rem;">
+            <a href="contact.html" class="btn btn--primary">Contact Us to Arrange Your Experience</a>
+            <a href="attractions.html" class="btn btn--outline">Explore Activities</a>
+          </div>
+        </div>
+
+        <div class="river-gallery-stack" data-reveal="slide-right">
+          <div class="media-frame">
+            <img src="assets/images/property/sunset-river-boat.jpg" alt="Sunset over the river with a boat near Hotel Nilwala Aluthgama" loading="lazy">
+          </div>
+          <div class="media-frame">
+            <img src="assets/images/property/balcony-pool-water.jpg" alt="Hotel Nilwala outdoor swimming pool and tranquil river vista" loading="lazy">
+          </div>
+          <div class="media-frame">
+            <img src="assets/images/property/balcony-palms-ocean.jpg" alt="Covered balcony overlooking coconut palms and waterways at Hotel Nilwala" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED ROOMS SECTION -->
+    <section class="section section--sky">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow">Verified Accommodation</span>
+          <h2 class="section-title">Featured Rooms at Hotel Nilwala</h2>
+          <p class="section-subtitle">
+            Authentic rooms listed on Booking.com and Agoda — contact our team directly for current seasonal rates and availability.
+          </p>
+        </div>
+
+        <div class="rooms-grid" id="home-featured-rooms">
+          <article class="room-card" data-reveal>
+            <div class="room-card__media">
+              <img src="assets/images/rooms/deluxe/deluxe-room-bed-desk.jpg" alt="Deluxe Double Room with Balcony and Sea View at Hotel Nilwala" loading="lazy">
+              <span class="room-card__badge">Sea &amp; River View</span>
+              <span class="room-card__photo-count">24 m² · 2 Adults</span>
+            </div>
+            <div class="room-card__body">
+              <h3 class="room-card__title">Deluxe Double Room with Balcony and Sea View</h3>
+              <div class="room-card__specs">
+                <span>1 Full / Double Bed</span>
+                <span>•</span>
+                <span>Private Balcony &amp; Terrace</span>
+                <span>•</span>
+                <span>Non-Smoking</span>
+              </div>
+              <p class="room-card__desc">
+                Spacious air-conditioned room opening onto a furnished covered balcony with views of the ocean horizon, garden, and river waterways.
+              </p>
+              <div class="amenity-chips">
+                <span class="amenity-chip">Private Balcony</span>
+                <span class="amenity-chip">Air Conditioning</span>
+                <span class="amenity-chip">Minibar &amp; Kettle</span>
+                <span class="amenity-chip">Flat-Screen TV</span>
+                <span class="amenity-chip">Private Bathroom</span>
+              </div>
+              <div class="room-card__footer">
+                <span class="room-card__rate-note" data-room-rate-note="deluxe-double-balcony">Request current rates</span>
+                <div class="room-card__actions">
+                  <button type="button" class="btn btn--outline btn--sm" data-room-details="deluxe-double-balcony">Room Details</button>
+                  <button type="button" class="btn btn--primary btn--sm" data-open-booking data-room-type="Deluxe Double Room with Balcony and Sea View">Inquire Now</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="room-card" data-reveal style="--reveal-delay: 100ms;">
+            <div class="room-card__media">
+              <img src="assets/images/rooms/superior/superior-room-main.jpg" alt="Superior Double Room interior at Hotel Nilwala" loading="lazy">
+              <span class="room-card__badge">High Floor</span>
+              <span class="room-card__photo-count">1 Queen Bed · 2 Adults</span>
+            </div>
+            <div class="room-card__body">
+              <h3 class="room-card__title">Superior Double Room</h3>
+              <div class="room-card__specs">
+                <span>1 Queen Bed</span>
+                <span>•</span>
+                <span>Air Conditioning</span>
+                <span>•</span>
+                <span>Non-Smoking</span>
+              </div>
+              <p class="room-card__desc">
+                Thoughtfully styled modern guestroom featuring a queen bed, soft coastal accents, comfortable lounge chairs, flat-screen TV, and tea/coffee station.
+              </p>
+              <div class="amenity-chips">
+                <span class="amenity-chip">1 Queen Bed</span>
+                <span class="amenity-chip">Air Conditioning</span>
+                <span class="amenity-chip">Ceiling Fan</span>
+                <span class="amenity-chip">Seating Lounge</span>
+                <span class="amenity-chip">Kettle &amp; Tea Tray</span>
+              </div>
+              <div class="room-card__footer">
+                <span class="room-card__rate-note" data-room-rate-note="superior-double">Request current rates</span>
+                <div class="room-card__actions">
+                  <button type="button" class="btn btn--outline btn--sm" data-room-details="superior-double">Room Details</button>
+                  <button type="button" class="btn btn--primary btn--sm" data-open-booking data-room-type="Superior Double Room">Inquire Now</button>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div style="text-align:center; margin-top:2.75rem;" data-reveal>
+          <a href="rooms.html" class="btn btn--navy">View All Rooms &amp; Galleries</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- WEDDINGS SECTION -->
+    <section class="section">
+      <div class="container split-grid">
+        <div data-reveal="slide-left">
+          <span class="eyebrow">Weddings &amp; Gatherings</span>
+          <h2 class="section-title">Celebrate Your Special Moments at Hotel Nilwala</h2>
+          <p class="section-subtitle" style="margin-bottom: 1.5rem;">
+            From intimate riverside vows and wedding receptions to private family celebrations and group events, our welcoming team provides meeting and banquet facilities surrounded by tropical palms and peaceful river scenery.
+          </p>
+          <p style="font-size:0.9rem; color:var(--text-muted); margin-bottom:1.75rem;">
+            Note: Specific event capacities, floral decor, and tailored menus are confirmed directly with our events coordinator.
+          </p>
+          <a href="weddings.html" class="btn btn--primary">Explore Weddings &amp; Events</a>
+        </div>
+
+        <div data-reveal="slide-right">
+          <div class="authentic-placeholder">
+            <img src="assets/logo/hotel-nilwala-logo.png" alt="Hotel Nilwala Official Logo" class="authentic-placeholder__logo">
+            <h3 class="authentic-placeholder__title">Dedicated Wedding &amp; Banquet Gallery</h3>
+            <p class="authentic-placeholder__text">
+              We showcase only genuine Hotel Nilwala photography. Authentic wedding setup &amp; banquet photographs can be requested directly from our team via WhatsApp or Email.
+            </p>
+            <a href="weddings.html" class="btn btn--outline btn--sm">Arrange Private Viewing</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROPERTY GALLERY SECTION (Manageable via Admin Panel) -->
+    <section class="section section--light-tint" id="property-gallery">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow">Authentic Property Gallery</span>
+          <h2 class="section-title">Moments at Hotel Nilwala</h2>
+          <p class="section-subtitle">
+            Genuine views of our riverfront pool, balconies, and surroundings in Aluthgama.
+          </p>
+        </div>
+        <div class="rooms-grid" id="hotel-gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- GUEST REVIEWS SECTION -->
+    <section class="section section--sky" id="guest-reviews">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow">Verified Guest Ratings &amp; Feedback</span>
+          <h2 class="section-title">Guest Reviews &amp; Experiences</h2>
+          <p class="section-subtitle">
+            Honest third-party platform scores and moderated guest stories — we never publish fabricated testimonials or unverified ratings.
+          </p>
+        </div>
+
+        <div class="reviews-layout">
+          <div data-reveal="slide-left">
+            <div class="ota-score-card">
+              <div class="ota-badges-row">
+                <div class="ota-badge-box">
+                  <span class="ota-badge-box__source">Booking.com Verified</span>
+                  <div class="ota-badge-box__score">8.8 <small style="font-size:1rem; color:var(--text-muted);">/ 10</small></div>
+                  <div class="ota-badge-box__meta">Excellent · 32 verified reviews</div>
+                </div>
+                <div class="ota-badge-box">
+                  <span class="ota-badge-box__source">Agoda Verified</span>
+                  <div class="ota-badge-box__score">8.5 <small style="font-size:1rem; color:var(--text-muted);">/ 10</small></div>
+                  <div class="ota-badge-box__meta">Excellent · 37 verified reviews</div>
+                </div>
+              </div>
+
+              <div class="score-bars">
+                <div class="score-bar-item">
+                  <div class="score-bar-item__head"><span>Staff Hospitality</span><span>9.1 / 10</span></div>
+                  <div class="score-bar-track"><div class="score-bar-fill" style="width:91%;"></div></div>
+                </div>
+                <div class="score-bar-item">
+                  <div class="score-bar-item__head"><span>Cleanliness</span><span>9.0 / 10</span></div>
+                  <div class="score-bar-track"><div class="score-bar-fill" style="width:90%;"></div></div>
+                </div>
+                <div class="score-bar-item">
+                  <div class="score-bar-item__head"><span>Value for Money</span><span>8.8 / 10</span></div>
+                  <div class="score-bar-track"><div class="score-bar-fill" style="width:88%;"></div></div>
+                </div>
+                <div class="score-bar-item">
+                  <div class="score-bar-item__head"><span>Location</span><span>8.7 / 10</span></div>
+                  <div class="score-bar-track"><div class="score-bar-fill" style="width:87%;"></div></div>
+                </div>
+                <div class="score-bar-item">
+                  <div class="score-bar-item__head"><span>Comfort</span><span>8.4 / 10</span></div>
+                  <div class="score-bar-track"><div class="score-bar-fill" style="width:84%;"></div></div>
+                </div>
+                <div class="score-bar-item">
+                  <div class="score-bar-item__head"><span>Facilities</span><span>8.1 / 10</span></div>
+                  <div class="score-bar-track"><div class="score-bar-fill" style="width:81%;"></div></div>
+                </div>
+              </div>
+            </div>
+
+            <div id="published-reviews-list" class="published-reviews-list"></div>
+          </div>
+
+          <div class="form-card" data-reveal="slide-right">
+            <h3 style="font-family:var(--font-display); font-size:1.75rem; color:var(--navy-900); margin-bottom:0.35rem;">Share Your Stay Experience</h3>
+            <p style="font-size:0.9rem; color:var(--text-muted); margin-bottom:1.35rem;">
+              Submitted reviews are stored securely and published after administrator moderation.
+            </p>
+
+            <form id="guest-review-form" novalidate>
+              <!-- Honeypot field for bot/spam protection -->
+              <div class="sr-only" aria-hidden="true">
+                <label for="rev-website">Leave empty</label>
+                <input type="text" id="rev-website" name="websiteUrl" tabindex="-1" autocomplete="off">
+              </div>
+
+              <div class="form-grid">
+                <div>
+                  <label class="form-label" for="rev-name">Guest Name *</label>
+                  <input class="form-control" type="text" id="rev-name" name="guestName" placeholder="Your name" required>
+                </div>
+                <div>
+                  <label class="form-label" for="rev-email">Email *</label>
+                  <input class="form-control" type="email" id="rev-email" name="email" placeholder="you@example.com" required>
+                </div>
+                <div class="form-group--full">
+                  <label class="form-label">Star Rating (1–5) *</label>
+                  <input type="hidden" id="review-rating-value" name="rating" value="5">
+                  <div id="review-star-picker" class="star-picker" role="radiogroup" aria-label="Star rating">
+                    <button type="button" class="star-btn" data-star="1" aria-label="1 star">★</button>
+                    <button type="button" class="star-btn" data-star="2" aria-label="2 stars">★</button>
+                    <button type="button" class="star-btn" data-star="3" aria-label="3 stars">★</button>
+                    <button type="button" class="star-btn" data-star="4" aria-label="4 stars">★</button>
+                    <button type="button" class="star-btn" data-star="5" aria-label="5 stars">★</button>
+                  </div>
+                </div>
+                <div class="form-group--full">
+                  <label class="form-label" for="rev-title">Review Title *</label>
+                  <input class="form-control" type="text" id="rev-title" name="title" placeholder="Summarize your stay" required>
+                </div>
+                <div class="form-group--full">
+                  <label class="form-label" for="rev-exp">Guest Experience *</label>
+                  <textarea class="form-control" id="rev-exp" name="experience" placeholder="Tell future guests about your stay at Hotel Nilwala..." required></textarea>
+                </div>
+                <div class="form-group--full">
+                  <label class="form-label" id="review-spam-question" for="rev-spam">Spam Protection *</label>
+                  <input class="form-control" type="number" id="rev-spam" name="spamCheck" placeholder="Enter sum" required>
+                </div>
+              </div>
+
+              <div id="review-form-status" aria-live="polite"></div>
+
+              <div style="margin-top:1.25rem; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.75rem;">
+                <button type="submit" class="btn btn--primary">Submit Review</button>
+                <button type="button" class="btn btn--outline btn--sm" data-open-admin>Moderator Approval</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- WAVY OCEAN FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-wave footer-wave--on-sky" aria-hidden="true">
+      <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+        <path class="footer-wave__layer-back" fill="#7dd0f8" fill-opacity="0.45" d="M0,48 C240,108 480,10 720,56 C960,102 1200,24 1440,68 L1440,120 L0,120 Z"></path>
+        <path fill="#0ea5e9" d="M0,72 C220,18 460,114 720,64 C980,14 1220,96 1440,48 L1440,120 L0,120 Z"></path>
+      </svg>
+    </div>
+
+    <div class="container footer-main">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo-badge">
+            <img src="assets/logo/hotel-nilwala-logo.png" alt="Hotel Nilwala Official Logo">
+          </div>
+          <p class="footer-desc">
+            Experience the beauty of river views, nearby beaches and warm Sri Lankan hospitality. Welcoming guests since 1992.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="rooms.html">Rooms</a></li>
+            <li><a href="weddings.html">Weddings &amp; Events</a></li>
+            <li><a href="attractions.html">Attractions</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Contact Information</h3>
+          <div class="footer-contact-list">
+            <div>Galle Road, Kaluwamodara, Aluthgama, Sri Lanka.</div>
+            <div>
+              Email:
+              <a href="mailto:hotelnilwala1993@gmail.com">hotelnilwala1993@gmail.com</a><br>
+              <a href="mailto:shehanabey1@gmail.com">shehanabey1@gmail.com</a>
+            </div>
+            <div>
+              Tel:
+              <a href="tel:+94342275017">+94 34 227 5017</a> ·
+              <a href="tel:+94344939755">0344 939 755</a> ·
+              <a href="tel:+94777470529">+94 777 470 529</a>
+            </div>
+            <div>
+              WhatsApp: <a href="https://wa.me/94701708944" target="_blank" rel="noopener noreferrer">0701708944</a>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Connect With Us</h3>
+          <div class="social-links">
+            <a href="https://www.facebook.com/p/Hotel-Nilwala-Aluthgama-100063777572714/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Hotel Nilwala Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 9H16V6h-2.5C11.57 6 10 7.57 10 9.5V11H8v3h2v7h3v-7h2.3l.5-3H13V9.5c0-.28.22-.5.5-.5z"/></svg>
+            </a>
+            <a href="https://wa.me/94701708944" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="WhatsApp 0701708944">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.03 2a9.97 9.97 0 0 0-8.48 15.22L2 22l4.94-1.5A9.98 9.98 0 1 0 12.03 2zm5.82 14.12c-.25.7-1.44 1.35-2 1.43-.53.08-1.2.11-1.93-.12-.45-.14-1.02-.34-1.76-.66-3.1-1.34-5.13-4.46-5.28-4.67-.15-.21-1.26-1.67-1.26-3.19 0-1.51.79-2.26 1.07-2.57.28-.31.61-.39.81-.39h.59c.19 0 .44-.07.69.53.25.61.86 2.11.94 2.26.08.15.13.33.03.53-.1.2-.15.33-.31.51-.15.18-.32.4-.46.53-.15.15-.31.32-.13.63.18.31.8 1.32 1.72 2.14 1.18 1.05 2.18 1.38 2.49 1.54.31.15.49.13.67-.08.18-.2.77-.9.98-1.21.21-.31.41-.26.69-.15.28.1 1.79.84 2.1 1 .31.15.51.23.59.36.08.13.08.74-.17 1.44z"/></svg>
+            </a>
+            <a href="mailto:hotelnilwala1993@gmail.com?cc=shehanabey1@gmail.com" class="social-btn" aria-label="Email Hotel Nilwala">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><polyline points="3 7 12 13 21 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Hotel Nilwala. All Rights Reserved.</span>
+        <button type="button" class="admin-trigger-btn" data-open-admin>Hotel Admin / Review Moderation</button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/booking.js"></script>
+  <script src="js/chatbot.js"></script>
+  <script src="js/reviews.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>
